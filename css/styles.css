@@ -548,15 +548,9 @@ h1 {
 }
 
 .price {
-  margin: 0 0 0.2rem;
+  margin: 0 0 1rem;
   font-weight: 700;
   font-size: 1.15rem;
-}
-
-.price-note {
-  margin: 0 0 1rem;
-  color: var(--grafito-soft);
-  font-size: 0.95rem;
 }
 
 .wa-form {
