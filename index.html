@@ -77,7 +77,7 @@
               <li><a href="#laboral">Laboral</a></li>
               <li><a href="#como-trabajo">Cómo trabajo</a></li>
               <li><a href="#preguntas">Preguntas</a></li>
-              <li><a href="#contacto">Contacto</a></li>
+              <li><a href="#contacto">Empezá</a></li>
             </ul>
           </nav>
         </details>
@@ -110,7 +110,7 @@
               >
                 Consultar por WhatsApp
               </a>
-              <a class="btn btn-ghost" href="#como-trabajo">Cómo trabajo</a>
+              <a class="btn btn-ghost" href="#contacto">Empezá</a>
             </div>
           </div>
 
@@ -223,6 +223,9 @@
               </p>
             </article>
           </div>
+          <p class="section-cta">
+            <a class="btn btn-ghost" href="#empezar-clinica">Empezá por clínica</a>
+          </p>
         </div>
       </section>
 
@@ -262,6 +265,9 @@
               </p>
             </article>
           </div>
+          <p class="section-cta">
+            <a class="btn btn-ghost" href="#empezar-deporte">Empezá por deporte</a>
+          </p>
         </div>
       </section>
 
@@ -284,6 +290,9 @@
               contexto aparecen esas conductas. Las sesiones son online.
             </p>
           </article>
+          <p class="section-cta">
+            <a class="btn btn-ghost" href="#empezar-laboral">Empezá por laboral</a>
+          </p>
         </div>
       </section>
 
@@ -367,10 +376,19 @@
               </p>
             </details>
             <details>
+              <summary>¿Cuál es el valor de una sesión individual?</summary>
+              <p>
+                La sesión individual online es de $40.000. Valor por sesión
+                online. Para equipos y capacitaciones, te respondo y armo un
+                presupuesto a medida.
+              </p>
+            </details>
+            <details>
               <summary>¿Cómo puedo consultar?</summary>
               <p>
-                Por WhatsApp o por correo. Contame brevemente qué estás buscando
-                y coordinamos.
+                Podés empezar desde la sección Empezá: elegís clínica, deporte o
+                laboral y se abre WhatsApp con un mensaje listo. También podés
+                escribirme por correo.
               </p>
             </details>
           </div>
@@ -379,11 +397,132 @@
 
       <section class="section section-alt" id="contacto" aria-labelledby="titulo-contacto">
         <div class="wrap">
+          <h2 id="titulo-contacto">Empezá</h2>
+          <p class="section-intro">
+            Elegí el área y escribime por WhatsApp. No hay reserva automática:
+            te respondo y coordinamos.
+          </p>
+
+          <div class="start-grid">
+            <article class="start-card start-clinica" id="empezar-clinica">
+              <p class="tag">Clínica</p>
+              <h3>¿Querés empezar terapia?</h3>
+              <p class="price">Sesión individual online: $40.000</p>
+              <p class="price-note">Valor por sesión online</p>
+              <a
+                class="btn btn-whatsapp"
+                href="https://wa.me/5491139587378?text=Hola%20Florencia%2C%20quiero%20empezar%20terapia%20%28cl%C3%ADnica%29."
+              >
+                Hablame y agendamos
+              </a>
+            </article>
+
+            <article class="start-card start-deporte" id="empezar-deporte">
+              <p class="tag">Deporte</p>
+              <h3>Psicología del deporte</h3>
+
+              <div class="start-option">
+                <h4>Deportista individual</h4>
+                <p class="price">Sesión individual: $40.000</p>
+                <p class="price-note">Valor por sesión online</p>
+                <a
+                  class="btn btn-whatsapp"
+                  href="https://wa.me/5491139587378?text=Hola%20Florencia%2C%20quiero%20empezar%20psicolog%C3%ADa%20del%20deporte%20individual."
+                >
+                  Hablame y agendamos
+                </a>
+              </div>
+
+              <div class="start-option">
+                <h4>Equipos</h4>
+                <p>Te respondo y armo un presupuesto a medida.</p>
+                <form class="wa-form" data-wa-kind="equipo" novalidate>
+                  <div class="field">
+                    <label for="equipo-deporte">Deporte</label>
+                    <input id="equipo-deporte" name="deporte" type="text" required autocomplete="off" />
+                  </div>
+                  <div class="field">
+                    <label for="equipo-cantidad">Cantidad de integrantes</label>
+                    <input
+                      id="equipo-cantidad"
+                      name="cantidad"
+                      type="number"
+                      min="1"
+                      step="1"
+                      inputmode="numeric"
+                      required
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="equipo-motivo">Motivo</label>
+                    <textarea id="equipo-motivo" name="motivo" rows="3" aria-describedby="equipo-motivo-hint"></textarea>
+                    <p class="hint" id="equipo-motivo-hint">Opcional, no hace falta dar detalles</p>
+                  </div>
+                  <p class="form-error" hidden></p>
+                  <button class="btn btn-whatsapp" type="submit">Enviar por WhatsApp</button>
+                </form>
+              </div>
+            </article>
+
+            <article class="start-card start-laboral" id="empezar-laboral">
+              <p class="tag">Laboral</p>
+              <h3>Ámbito laboral</h3>
+
+              <div class="start-option">
+                <h4>Individual</h4>
+                <p class="price">Sesión individual: $40.000</p>
+                <p class="price-note">Valor por sesión online</p>
+                <a
+                  class="btn btn-whatsapp"
+                  href="https://wa.me/5491139587378?text=Hola%20Florencia%2C%20quiero%20empezar%20sesiones%20individuales%20%28laboral%29."
+                >
+                  Hablame y agendamos
+                </a>
+              </div>
+
+              <div class="start-option">
+                <h4>Capacitación a equipos</h4>
+                <p>Te respondo y armo un presupuesto a medida.</p>
+                <form class="wa-form" data-wa-kind="capacitacion" novalidate>
+                  <div class="field">
+                    <label for="capacitacion-empresa">Empresa o rubro</label>
+                    <input id="capacitacion-empresa" name="empresa" type="text" autocomplete="organization" />
+                    <p class="hint">Opcional</p>
+                  </div>
+                  <div class="field">
+                    <label for="capacitacion-cantidad">Cantidad de integrantes</label>
+                    <input
+                      id="capacitacion-cantidad"
+                      name="cantidad"
+                      type="number"
+                      min="1"
+                      step="1"
+                      inputmode="numeric"
+                      required
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="capacitacion-motivo">Motivo</label>
+                    <textarea
+                      id="capacitacion-motivo"
+                      name="motivo"
+                      rows="3"
+                      aria-describedby="capacitacion-motivo-hint"
+                    ></textarea>
+                    <p class="hint" id="capacitacion-motivo-hint">Opcional, no hace falta dar detalles</p>
+                  </div>
+                  <p class="form-error" hidden></p>
+                  <button class="btn btn-whatsapp" type="submit">Enviar por WhatsApp</button>
+                </form>
+              </div>
+            </article>
+          </div>
+
           <div class="contact-panel">
-            <h2 id="titulo-contacto">Contacto</h2>
+            <h3>Contacto directo</h3>
             <p>
-              Si querés consultar por una sesión, escribime por WhatsApp. También
-              podés mandarme un correo o encontrarme en Instagram y LinkedIn.
+              También podés escribirme por WhatsApp, mandarme un correo o
+              encontrarme en Instagram y LinkedIn.
             </p>
             <div class="contact-actions">
               <a

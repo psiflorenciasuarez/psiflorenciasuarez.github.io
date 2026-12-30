@@ -256,8 +256,10 @@ h1 {
   padding: 0.7rem 1.2rem;
   border-radius: 999px;
   text-decoration: none;
+  font: inherit;
   font-weight: 700;
   border: 2px solid transparent;
+  cursor: pointer;
 }
 
 .btn-whatsapp {
@@ -486,11 +488,131 @@ h1 {
   color: var(--grafito-soft);
 }
 
+.section-cta {
+  margin: 1.4rem 0 0;
+}
+
+.start-grid {
+  display: grid;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.start-card {
+  background: var(--papel);
+  border-radius: var(--radio);
+  padding: 1.35rem 1.2rem 1.45rem;
+  box-shadow: var(--sombra);
+  border-top: 6px solid var(--grafito);
+}
+
+.start-card h3 {
+  margin: 0.3rem 0 0.8rem;
+  font-size: 1.45rem;
+}
+
+.start-card h4 {
+  margin: 0 0 0.45rem;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.15rem;
+}
+
+.start-clinica {
+  border-top-color: var(--mostaza);
+}
+
+.start-clinica .tag {
+  color: var(--mostaza-deep);
+}
+
+.start-deporte {
+  border-top-color: var(--naranja);
+}
+
+.start-deporte .tag {
+  color: var(--naranja-deep);
+}
+
+.start-laboral {
+  border-top-color: var(--petroleo);
+}
+
+.start-laboral .tag {
+  color: var(--petroleo);
+}
+
+.start-option + .start-option {
+  margin-top: 1.2rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid rgba(44, 49, 52, 0.1);
+}
+
+.price {
+  margin: 0 0 0.2rem;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.price-note {
+  margin: 0 0 1rem;
+  color: var(--grafito-soft);
+  font-size: 0.95rem;
+}
+
+.wa-form {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 0.85rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.field label {
+  font-weight: 700;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--grafito);
+  background: var(--crema);
+  border: 1px solid rgba(44, 49, 52, 0.2);
+  border-radius: 0.75rem;
+  padding: 0.7rem 0.8rem;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 5.5rem;
+}
+
+.hint {
+  margin: 0;
+  color: var(--grafito-soft);
+  font-size: 0.92rem;
+}
+
+.form-error {
+  margin: 0;
+  color: #8a2b2b;
+  font-weight: 700;
+}
+
 .contact-panel {
   background: var(--grafito);
   color: var(--crema);
   border-radius: calc(var(--radio) + 0.3rem);
   padding: 1.6rem 1.3rem;
+}
+
+.contact-panel h3 {
+  margin: 0 0 0.7rem;
+  color: var(--crema);
+  font-size: 1.45rem;
 }
 
 .contact-panel h2,
@@ -580,6 +702,10 @@ h1 {
     grid-template-columns: 1fr 1fr;
   }
 
+  .start-grid {
+    grid-template-columns: 1fr;
+  }
+
   .hero-grid {
     align-items: center;
     grid-template-columns: 1.15fr 0.85fr;
@@ -595,6 +721,13 @@ h1 {
 
   .site-footer {
     padding-bottom: 2.4rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  .start-grid {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
   }
 }
 

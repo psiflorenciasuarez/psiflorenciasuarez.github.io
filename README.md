@@ -13,7 +13,9 @@ Los datos de contacto que se usan en todo el sitio:
 - Instagram: `https://www.instagram.com/psi.florenciasuarez/`
 - LinkedIn: `https://www.linkedin.com/in/florenciasuarezpsi/`
 
-Si cambiás un teléfono, un enlace o una matrícula, actualizalo también en el pie de página, en el bloque de contacto y en los botones de WhatsApp.
+Si cambiás un teléfono, un enlace o una matrícula, actualizalo también en el pie de página, en el bloque de contacto, en los botones de WhatsApp y en `js/main.js`.
+
+La sección Empezá (`#contacto`) arma enlaces de WhatsApp. Los formularios de equipos y capacitaciones no guardan datos: `js/main.js` solo construye el mensaje y abre `wa.me`.
 
 Los estilos están en `css/styles.css`. Los colores de marca son mostaza (clínica), naranja (deporte), azul petróleo (laboral) y gris grafito (piezas generales).
 
