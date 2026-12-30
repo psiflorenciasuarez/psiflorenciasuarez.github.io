@@ -4,7 +4,7 @@ Sitio estático en HTML y CSS. GitHub Pages lo publica tal cual, sin paso de com
 
 ## Cómo editar el contenido
 
-El texto de la página está en `index.html`. Cada sección tiene un `id` (`sobre-mi`, `clinica`, `deporte`, `como-trabajo`, `preguntas`, `contacto`) para ubicarla rápido.
+El texto de la página está en `index.html`. Cada sección tiene un `id` (`sobre-mi`, `clinica`, `deporte`, `laboral`, `como-trabajo`, `preguntas`, `contacto`) para ubicarla rápido.
 
 Los datos de contacto que se usan en todo el sitio:
 
@@ -15,7 +15,7 @@ Los datos de contacto que se usan en todo el sitio:
 
 Si cambiás un teléfono, un enlace o una matrícula, actualizalo también en el pie de página, en el bloque de contacto y en los botones de WhatsApp.
 
-Los estilos están en `css/styles.css`. Los colores de marca son mostaza (clínica), naranja (deporte), azul petróleo (trabajo) y gris grafito (piezas generales).
+Los estilos están en `css/styles.css`. Los colores de marca son mostaza (clínica), naranja (deporte), azul petróleo (laboral) y gris grafito (piezas generales).
 
 ## Foto profesional
 

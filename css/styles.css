@@ -393,7 +393,8 @@ h1 {
   border-top: 6px solid var(--grafito);
 }
 
-.section-alt .card {
+.section-alt .card,
+.section-alt .steps li {
   background: var(--crema);
 }
 
@@ -430,12 +431,11 @@ h1 {
   color: var(--naranja-deep);
 }
 
-.card-trabajo {
+.card-laboral {
   border-top-color: var(--petroleo);
-  margin-top: 1.25rem;
 }
 
-.card-trabajo .tag {
+.card-laboral .tag {
   color: var(--petroleo);
 }
 
@@ -470,7 +470,7 @@ h1 {
 }
 
 .faq-list details {
-  background: var(--crema);
+  background: var(--papel);
   border-radius: 1rem;
   padding: 0.2rem 1rem;
 }
