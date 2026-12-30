@@ -1,4 +1,4 @@
-# Sitio de Lic. Florencia Suárez
+# Sitio de Lic. Florencia Suarez
 
 Sitio estático en HTML y CSS. GitHub Pages lo publica tal cual, sin paso de compilación.
 
@@ -25,7 +25,7 @@ La foto está en el hero y en Sobre mí, dentro de `index.html`. Los archivos we
 - `assets/img/florencia-suarez-480.jpg` y `.webp` (versión chica)
 - `assets/og-image.jpg` (imagen para redes, 1200 × 630)
 
-El texto alternativo es `Lic. Florencia Suárez, psicóloga`. Si cambiás la foto, reemplazá esos archivos y actualizá también la imagen de Open Graph.
+El texto alternativo es `Lic. Florencia Suarez, psicóloga`. Si cambiás la foto, reemplazá esos archivos y actualizá también la imagen de Open Graph.
 
 ## Publicación
 
