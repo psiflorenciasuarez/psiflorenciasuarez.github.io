@@ -34,3 +34,4 @@ El texto alternativo es `Lic. Florencia Suarez, psicóloga`. Si cambiás la foto
 El archivo `CNAME` apunta el sitio a `psiflorenciasuarez.com`. El DNS de ese dominio todavía hay que configurarlo.
 
 No hace falta Jekyll: el archivo `.nojekyll` evita que GitHub Pages procese el sitio con ese generador.
+
